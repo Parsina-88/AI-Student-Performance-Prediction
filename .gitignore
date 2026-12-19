@@ -1,0 +1,93 @@
+# ==========================================
+# PYTHON CACHE
+# ==========================================
+__pycache__/
+*.py[cod]
+
+# ==========================================
+# VIRTUAL ENVIRONMENTS
+# ==========================================
+.venv/
+venv/
+env/
+ENV/
+
+# ==========================================
+# DATABASE FILES
+# ==========================================
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+
+# ==========================================
+# PRIVATE DATA FILES
+# ==========================================
+data/*.csv
+data/*.xlsx
+data/*.xls
+data/*.json
+data/*.txt
+
+# ==========================================
+# MACHINE LEARNING MODELS
+# ==========================================
+models/*.pkl
+models/*.joblib
+models/*.h5
+models/*.keras
+models/*.pt
+models/*.pth
+
+# ==========================================
+# PASSWORDS AND ENVIRONMENT VARIABLES
+# ==========================================
+.env
+.env.*
+!.env.example
+
+# ==========================================
+# API KEYS AND CREDENTIALS
+# ==========================================
+credentials.json
+client_secret*.json
+token.json
+secrets.json
+*.pem
+*.key
+*.p12
+*.pfx
+
+# ==========================================
+# LOGS AND TEMPORARY FILES
+# ==========================================
+*.log
+*.tmp
+
+# ==========================================
+# BACKUP FILES
+# ==========================================
+*.bak
+*.backup
+*.old
+BACKUPS/
+backups/
+
+# ==========================================
+# BUILD FILES
+# ==========================================
+build/
+dist/
+*.spec
+
+# ==========================================
+# SYSTEM FILES
+# ==========================================
+.DS_Store
+Thumbs.db
+desktop.ini
